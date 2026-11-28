@@ -16,7 +16,7 @@ video ──▶ mocap ──▶ PoseFrame[] ──▶ character ──▶ line-d
 - **Character side**: takes `PoseFrame[]` and renders and animates a hand-drawn character. It owns rigging, stroke style, interpolation between frames, and playback. It must not depend on the video or on how poses were detected.
 - **The contract**: `src/types/pose.ts`. Both sides import from there and never from each other. Either side should be replaceable (another pose model, a recorded JSON file, a different character) without touching the other.
 
-Neither side is built yet. Planned locations: `src/mocap/` and `src/character/`.
+The mocap side is built in `src/mocap/` and has its own page at `/mocap` (upload a video, see the skeleton overlay, tune smoothing in DialKit, export `PoseFrame[]` as JSON). The character side is not built yet; planned location `src/character/`.
 
 ### `PoseFrame`
 
